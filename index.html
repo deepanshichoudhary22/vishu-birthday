@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dceeff">
+<title>For Vishu 💙 — Happy Birthday</title>
+<style>
+:root{--ink:#244b70;--blue:#6ca6d9;--pale:#eaf5ff;--paper:#fffdf8;--line:#b8d7f1;--deep:#315f89;--pink:#f6b9c9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 12% 8%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#e8f4ff,#f8fbff 48%,#e1f0ff);background-size:34px 34px,auto;min-height:100vh}
+button,input{font:inherit}
+button{cursor:pointer}
+.page{width:min(940px,calc(100% - 28px));margin:24px auto 50px}
+.paper{position:relative;background:rgba(255,255,255,.88);border:1px solid #c7def1;border-radius:22px;padding:clamp(22px,5vw,54px);box-shadow:0 14px 45px #477eaa20;overflow:hidden}
+.paper:before{content:"";position:absolute;inset:12px;border:1px dashed #a9cbe8;border-radius:15px;pointer-events:none}
+.tape{position:absolute;width:94px;height:25px;background:#b9dcf4aa;top:12px;left:50%;transform:translateX(-50%) rotate(-3deg);z-index:2}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#6b9bc4}
+h1,h2,h3,p{position:relative}
+h1{font-size:clamp(42px,9vw,78px);line-height:.98;margin:16px 0;color:#2e5d88;font-weight:normal}
+h2{font-size:clamp(28px,5vw,42px);font-weight:normal;margin:8px 0 14px}
+h3{font-size:22px;font-weight:normal;margin:0 0 10px}
+p{line-height:1.7;font-size:16px}
+.center{text-align:center}
+.script{font-style:italic;color:#588bb8}
+.hero{min-height:75vh;display:grid;place-items:center;text-align:center}
+.hero-inner{max-width:650px;position:relative;z-index:1}
+.heart{font-size:42px;display:inline-block;animation:float 2.8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px) rotate(5deg)}}
+.btn{border:0;border-radius:999px;background:var(--deep);color:white;padding:13px 24px;box-shadow:0 5px 0 #21496d;font:700 14px Arial,sans-serif;letter-spacing:.3px;transition:.18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #21496d}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #21496d}
+.btn.secondary{background:#e5f2fd;color:#315f89;box-shadow:0 5px 0 #b7d3ec}
+.btn.secondary:hover{box-shadow:0 7px 0 #b7d3ec}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.section{margin-top:24px;display:none}
+.section.active{display:block;animation:appear .45s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px auto 0}
+.nav button{border:1px solid #b8d7f1;background:#ffffffbb;color:#47769e;border-radius:20px;padding:8px 12px;font:12px Arial,sans-serif}
+.nav button.active{background:#dceeff;color:#244b70}
+.sticker{display:inline-block;background:#e8f4ff;border:1px solid #c3def4;padding:9px 13px;border-radius:9px;transform:rotate(-3deg);font:12px Arial,sans-serif;color:#507fa7}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.note{background:#f5faff;border:1px solid #c9e0f4;border-radius:14px;padding:20px}
+.special-memory{margin-top:30px;padding-top:24px;border-top:1px dashed #a9cbe8}.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;margin-top:18px}
+.photo-card{background:white;padding:9px 9px 14px;box-shadow:0 5px 18px #315f8920;transform:rotate(var(--tilt));border:1px solid #e1eaf2}
+.photo-card img{width:100%;height:180px;object-fit:cover;background:#eaf4fc;display:block}
+.photo-card small{display:block;text-align:center;margin-top:10px;font-style:italic;color:#547da0}
+.upload{display:inline-block;border:1px dashed #82b5dd;padding:12px 18px;border-radius:12px;background:#f5faff;color:#315f89;font:13px Arial,sans-serif;margin-top:10px}
+.upload input{max-width:190px;font-size:12px}
+.cake-wrap{margin:25px auto 10px;width:210px;height:180px;position:relative}
+.cake{position:absolute;bottom:0;left:20px;width:170px;height:88px;background:#8ab9df;border-radius:12px 12px 18px 18px;box-shadow:inset 0 -10px #6da3d0}
+.cake:before{content:"";position:absolute;top:-16px;left:0;width:100%;height:32px;border-radius:50%;background:#fff2f7;border-bottom:5px solid #f3c4d4}
+.cake:after{content:"";position:absolute;top:28px;left:0;width:100%;height:8px;background:#d4eaff}
+.candle{position:absolute;bottom:103px;left:99px;width:12px;height:43px;background:repeating-linear-gradient(45deg,#fff 0 5px,#7eb2dd 5px 10px);border-radius:4px}
+.flame{position:absolute;bottom:145px;left:98px;width:15px;height:22px;background:#ffc85c;border-radius:50% 50% 45% 45%;box-shadow:0 0 20px #ffc85c;animation:flicker .5s infinite alternate}
+@keyframes flicker{to{transform:scale(.82) rotate(5deg)}}
+.blown .flame{display:none}
+.envelope{width:210px;height:140px;background:#d6eaff;margin:30px auto;position:relative;border:1px solid #a8cce9;border-radius:8px;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px #315f8920}
+.envelope:before{content:"";position:absolute;inset:0;background:#bddaf2;clip-path:polygon(0 0,50% 58%,100% 0);border-radius:8px 8px 0 0}
+.envelope span{z-index:1;font-size:30px}
+.letter{display:none;background:#fffdf8;border:1px solid #e8d9bd;padding:24px;max-width:620px;margin:0 auto;border-radius:8px;box-shadow:0 6px 20px #315f8915;text-align:left}
+.letter.open{display:block;animation:appear .4s}
+.gift{width:150px;height:125px;margin:25px auto;position:relative;cursor:pointer}
+.gift-box{position:absolute;bottom:0;width:150px;height:95px;background:#8dbbe1;border-radius:8px}
+.gift-box:before{content:"";position:absolute;left:62px;width:25px;height:100%;background:#f8d8e3}
+.gift-lid{position:absolute;top:15px;left:-7px;width:164px;height:25px;background:#6e9fc9;border-radius:6px;transition:.5s}
+.gift-lid:after{content:"";position:absolute;left:67px;top:-24px;width:30px;height:25px;border:7px solid #f8d8e3;border-radius:50%}
+.gift.open .gift-lid{transform:translateY(-48px) rotate(-12deg)}
+.final-message{display:none;font-size:21px;font-style:italic;color:#315f89}
+.final-message.show{display:block;animation:appear .5s}
+footer{text-align:center;color:#7097b8;font:12px Arial,sans-serif;margin:22px 0}
+.sparkle{position:fixed;pointer-events:none;z-index:20;animation:fall 1.4s ease-out forwards;font-size:20px}
+@keyframes fall{to{transform:translateY(100vh) rotate(300deg);opacity:0}}
+@media(max-width:620px){.two-col{grid-template-columns:1fr}.paper{padding:28px 22px}.hero{min-height:68vh}.photo-card img{height:155px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="paper hero" id="home">
+    <div class="tape"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">A little website, made with a lot of love</div>
+      <div class="heart">💙</div>
+      <h1>Happy Birthday,<br><span class="script">Vishu!</span></h1>
+      <p>To my favourite person, my baby —<br>your day deserves a little extra magic.</p>
+      <div class="sticker">10 December · just for you</div>
+      <div class="actions"><button class="btn" onclick="go('celebrate')">Open your surprise ✨</button></div>
+    </div>
+  </section>
+
+  <nav class="nav" aria-label="Birthday pages">
+    <button class="active" onclick="go('home')">Start</button>
+    <button onclick="go('celebrate')">Birthday</button>
+    <button onclick="go('memories')">Our memories</button>
+    <button onclick="go('letter')">A letter</button>
+    <button onclick="go('gift')">One last thing</button>
+  </nav>
+
+  <section class="paper section" id="celebrate">
+    <div class="tape"></div>
+    <div class="center">
+      <div class="eyebrow">Today is all about you</div>
+      <h2>Make a wish, baby! 🎂</h2>
+      <p>I hope this year brings you a hundred reasons to smile.</p>
+      <div class="cake-wrap" id="cakeWrap"><div class="flame"></div><div class="candle"></div><div class="cake"></div></div>
+      <button class="btn" onclick="blowCandles()">Blow the candles 🕯️</button>
+      <p id="wishText" class="script">Take a deep breath and make your wish…</p>
+      <div class="actions"><button class="btn secondary" onclick="go('memories')">Next: our memories →</button></div>
+    </div>
+  </section>
+
+  <section class="paper section" id="memories">
+    <div class="tape"></div>
+    <div class="center">
+      <div class="eyebrow">Little moments, big feelings</div>
+      <h2>Our little memory book 📸</h2>
+      <p>Every picture has a story. Add your favourite moments together here.</p>
+      
+      <div class="photo-grid" id="photoGrid">
+        <div class="photo-card" style="--tilt:-2deg"><img src="photos/memory-1.jpg" alt="Vishu outdoors" loading="lazy"><small>One of my favourite views 💙</small></div>
+        <div class="photo-card" style="--tilt:2deg"><img src="photos/memory-2.jpg" alt="A cute illustrated couple photo" loading="lazy"><small>Us, in our own little world 🫶🏻</small></div>
+        <div class="photo-card" style="--tilt:-1deg"><img src="photos/memory-3.jpg" alt="Vishu mirror selfie" loading="lazy"><small>My handsome boy ✨</small></div>
+        <div class="photo-card" style="--tilt:2deg"><img src="photos/memory-4.jpg" alt="Vishu in an orange shirt" loading="lazy"><small>That smile, always 🩵</small></div>
+        <div class="photo-card" style="--tilt:-2deg"><img src="photos/memory-5.jpg" alt="Vishu by an arched doorway" loading="lazy"><small>Little moments I keep 💌</small></div>
+        <div class="photo-card" style="--tilt:1deg"><img src="photos/memory-6.jpg" alt="Vishu in a denim shirt" loading="lazy"><small>My favourite person 💙</small></div>
+      </div>
+      <div class="special-memory">
+        <div class="sticker">A VERY SPECIAL MEMORY · JUST FOR YOU</div>
+        <h3 class="script" style="margin-top:18px">And here's the little birthday star… 🥹</h3>
+        <div class="photo-card" style="--tilt:-1deg;max-width:310px;margin:18px auto">
+          <img src="photos/memory-7.jpg" alt="Vishu as a little child at a birthday celebration" loading="lazy" style="height:auto;max-height:440px;object-fit:contain">
+          <small>Baby Vishu 🩵 · Your most precious little beginning</small>
+        </div>
+        <p class="script">From this tiny birthday boy to the person you are today — I hope life keeps giving you reasons to smile.</p>
+      </div>
+
+      <p class="script">A thousand ordinary moments with you would still be my favourite.</p>
+      <div class="actions"><button class="btn secondary" onclick="go('letter')">Next: a letter for you →</button></div>
+    </div>
+  </section>
+
+  <section class="paper section" id="letter">
+    <div class="tape"></div>
+    <div class="center">
+      <div class="eyebrow">Open when you need a reminder</div>
+      <h2>A little note for my baby 💌</h2>
+      <p>Tap the envelope. These words are yours.</p>
+      <div class="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open love letter"><span>💙</span></div>
+      <article class="letter" id="letterContent">
+        <p>Happpyyyy birthdayyyy bby 🫂🥂</p>
+        <p>I pray ki iss saal apki sari wishes puri ho jayee or aap sb kuch acche se krro aage. So, don't take stress everything will be alright 🩷.</p>
+        <p>I believe in youuu 🫶🏻</p>
+        <p class="script">And I hope you never forget how special you are to me. Keep smiling, keep dreaming, and keep being you. I'm always cheering for you, baby. 💙</p>
+        <p style="text-align:right">With all my love,<br>your girl 🩷</p>
+      </article>
+      <div class="actions"><button class="btn secondary" onclick="go('gift')">One last surprise →</button></div>
+    </div>
+  </section>
+
+  <section class="paper section" id="gift">
+    <div class="tape"></div>
+    <div class="center">
+      <div class="eyebrow">Just one more thing…</div>
+      <h2>A tiny gift for you 🎁</h2>
+      <p>Because you deserve all the happiness in the world.</p>
+      <div class="gift" id="gift" onclick="openGift()" role="button" tabindex="0" aria-label="Open birthday gift"><div class="gift-lid"></div><div class="gift-box"></div></div>
+      <p class="script">Tap to unwrap your surprise</p>
+      <div class="final-message" id="finalMessage">No matter what this year brings, I hope you remember: I believe in you, I'm proud of you, and I'm always wishing the best for you. Happy birthday, my baby. 💙🫂</div>
+      <div class="actions"><button class="btn secondary" onclick="go('home')">Read it all again ↺</button></div>
+    </div>
+  </section>
+  <footer>Made with love, just for Vishu · 10 December 💙</footer>
+</main>
+<script>
+function go(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+  if(id!=='home') document.getElementById(id).classList.add('active');
+  const ids=['home','celebrate','memories','letter','gift'];
+  const idx=ids.indexOf(id);
+  const buttons=document.querySelectorAll('.nav button');
+  if(buttons[idx]) buttons[idx].classList.add('active');
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+}
+function confetti(){
+  const symbols=['💙','🩵','✨','🫶🏻','🎉'];
+  for(let i=0;i<28;i++){
+    const s=document.createElement('span');s.className='sparkle';s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    s.style.left=Math.random()*100+'vw';s.style.top='-25px';s.style.animationDelay=Math.random()*.6+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2200);
+  }
+}
+function blowCandles(){
+  document.getElementById('cakeWrap').classList.add('blown');
+  document.getElementById('wishText').textContent='Wish made! May every good thing find its way to you. 💙';
+  confetti();
+}
+function openLetter(){document.getElementById('letterContent').classList.toggle('open');}
+function openGift(){document.getElementById('gift').classList.add('open');document.getElementById('finalMessage').classList.add('show');confetti();}
+document.querySelectorAll('[role="button"]').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}}));
+</script>
+</body>
+</html>
